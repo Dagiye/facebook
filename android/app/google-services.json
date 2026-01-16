@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "441036112846",
+    "project_id": "facebook-f39ae",
+    "storage_bucket": "facebook-f39ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441036112846:android:5e4dfbcb2789178546219f",
+        "android_client_info": {
+          "package_name": "com.example.facebook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "441036112846-h38pdnn364crtauqps44jltojre20dkk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.facebook",
+            "certificate_hash": "9f6644d17deeb25d6dd2b4cb624f905b848cca6f"
+          }
+        },
+        {
+          "client_id": "441036112846-3rc78hf87fdm8pkqb5mb443gs3o57p21.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnxFY3SnBjHRf9s7Ut26cgbIKNEAxLEdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "441036112846-3rc78hf87fdm8pkqb5mb443gs3o57p21.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
